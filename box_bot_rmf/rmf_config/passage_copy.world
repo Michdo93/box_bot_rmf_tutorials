@@ -347,6 +347,8 @@
       <uri>model://passage_L1</uri>
       <pose>0 0 0.0 0 0 0</pose>
     </include>
-    <rmf_charger_waypoints name="charger_waypoints" />
+    <rmf_charger_waypoints name="charger_waypoints">
+      <rmf_vertex name="start" x="0.4534968687402227" y="-1.5277639491955703" level="L1" />
+    </rmf_charger_waypoints>
   </world>
 </sdf>

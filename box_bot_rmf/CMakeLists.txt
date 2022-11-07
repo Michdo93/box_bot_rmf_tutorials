@@ -120,5 +120,8 @@ install(DIRECTORY
   rmf_config
   launch
   worlds
+  adapter_config
+  dashboard_config
+  rviz_config
   DESTINATION share/${PROJECT_NAME}
 )

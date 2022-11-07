@@ -14,10 +14,10 @@ from launch.actions import OpaqueFunction
 def gen_robot_list(num_r):
 
     robots = []
-    pose_1 = [0.34, -1.5, 0.08]
+    pose_1 = [0.34, -1.5, 0.3]
 
     pose_array = [pose_1]
-    robot_name_array = ["box_bot"]
+    robot_name_array = ["box_bot_1"]
 
     number_of_robots = min(num_r, len(robot_name_array))
 
