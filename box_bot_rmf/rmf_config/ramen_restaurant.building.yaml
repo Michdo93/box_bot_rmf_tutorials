@@ -34,11 +34,13 @@ levels:
       - [16, 17, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [17, 18, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [18, 5, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
-      - [2, 19, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [3, 19, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [12, 11, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [12, 9, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
       - [15, 18, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
+      - [2, 20, {bidirectional: [4, false], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
+      - [20, 3, {bidirectional: [4, true], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
+      - [19, 2, {bidirectional: [4, false], demo_mock_floor_name: [1, ""], demo_mock_lift_name: [1, ""], graph_idx: [2, 0], orientation: [1, ""], speed_limit: [3, 0]}]
     layers:
       {}
     measurements:
@@ -58,11 +60,12 @@ levels:
       - [388.92000000000002, 1234.404, 0, table1]
       - [392.88900000000001, 1102.0799999999999, 0, ""]
       - [511.21300000000002, 315.14600000000002, 0, box_bot_2_charging_station, {dock_name: [1, box_bot_2_charging_station], is_charger: [4, true], is_parking_spot: [4, true]}]
-      - [511.21300000000002, 515.56600000000003, 0, box_bot_2_in]
+      - [514.28999999999996, 740.09299999999996, 0, box_bot_2_in]
       - [511.21300000000002, 971.22000000000003, 0, ""]
       - [771.60699999999997, 304.36399999999998, 0, box_bot_3_charging_station, {dock_name: [1, box_bot_3_charging_station], is_charger: [4, true], is_parking_spot: [4, true]}]
-      - [771.60699999999997, 518.66499999999996, 0, box_bot_3_in]
+      - [765.14300000000003, 749.29899999999998, 0, box_bot_3_in]
       - [771.60699999999997, 974.23400000000004, 0, ""]
-      - [252.87899999999999, 517.59699999999998, 0, box_bot_1_in]
+      - [386.14600000000002, 745.07600000000002, 0, box_bot_1_in]
+      - [232.11600000000001, 747.245, 0, box_bot_1_out, {dock_name: [1, box_bot_1_out]}]
 lifts: {}
 name: ramen_restaurant

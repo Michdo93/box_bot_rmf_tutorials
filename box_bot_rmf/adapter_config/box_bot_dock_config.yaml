@@ -1,0 +1,13 @@
+box_bot:
+  cleaning_zone_1:
+    level_name: "L1"
+    path: [ [9.4754, -10.7789, 0.0],
+            [10.0770, -11.1298, 0.0],
+            [10.6786, -11.1298, 0.0],
+            [10.6786, -11.5309, 0.0],
+            [9.4754, -11.5309, 0.0]]
+    finish_waypoint: "cleaning_zone_1"
+  box_bot_1_charging_station:
+    level_name: "L1"
+    path: [ [0.5877, -0.7463, 0.0]]
+    finish_waypoint: "box_bot_1_charging_station"

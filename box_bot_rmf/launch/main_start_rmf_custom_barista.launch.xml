@@ -1,0 +1,8 @@
+<?xml version='1.0' ?>
+<launch>
+
+    <include file="$(find-pkg-share box_bot_rmf)/launch/start_rmf_custom_common_barista.launch.xml"/>
+    <include file="$(find-pkg-share box_bot_rmf)/launch/start_rmf_custom_adapter_barista.launch.xml"/>
+
+
+</launch>
