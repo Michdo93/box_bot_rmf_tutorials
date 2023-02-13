@@ -1,0 +1,11 @@
+<?xml version='1.0' ?>
+<launch>
+
+    <include file="$(find-pkg-share box_bot_rmf)/launch/start_rmf_custom_common.launch.xml">
+        <arg name="map_name" value="ramen_restaurant_dock" />
+    </include>
+    <include file="$(find-pkg-share box_bot_rmf)/launch/start_rmf_custom_adapter_dock.launch.xml">
+        <arg name="map_name" value="ramen_restaurant_dock" />
+    </include>
+
+</launch>

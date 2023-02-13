@@ -4,9 +4,10 @@
   <arg name="map_name" default="ramen_restaurant"/>
 
   <!-- Adapter launch -->
-  <include file="$(find-pkg-share box_bot_rmf)/launch/rmf_custom_barista.launch.xml">
+  <include file="$(find-pkg-share box_bot_rmf)/launch/rmf_custom.launch.xml">
     <arg name="use_sim_time" value="$(var use_sim_time)"/>
     <arg name="map_name" value="$(var map_name)" />
+    <arg name="adapter_config_name" value="barista_config_restaurant.yaml"/>
   </include>
 
 
